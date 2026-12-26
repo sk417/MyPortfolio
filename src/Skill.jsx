@@ -22,7 +22,7 @@ const Skill = () =>{
                         {show && <div className="ans">
                            <p> C </p> <progress value="80" max="100"></progress>
                            <p> C++ </p> <progress value="80" max="100"></progress>
-                           <p> Java </p> <progress value="50" max="100"></progress>
+                           <p> Java </p> <progress value="70" max="100"></progress>
                            <p> Python </p> <progress value="40" max="100"></progress>
                         </div>}
                     </div>
@@ -32,21 +32,24 @@ const Skill = () =>{
                            <p> HTML </p> <progress value="75" max="100"></progress>
                            <p> CSS </p> <progress value="70" max="100"></progress>
                            <p> BootStrap </p> <progress value="70" max="100"></progress>
-                           <p> React js </p> <progress value="65" max="100"></progress>
+                           <p> Angular </p> <progress value="65" max="100"></progress>
                            <p> JavaScript </p> <progress value="60" max="100"></progress>
+                           <p> TypeScript </p> <progress value="60" max="100"></progress>
                         </div>}
                     </div>
                     <div className="back">
                         <h2 className="heading" onClick={()=> setState2(!show2)}> Backend Developer&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i className={show2===true?`fa fa-chevron-up`:`fa fa-chevron-down`} aria-hidden="true"></i></h2>
                         {show2 &&<div className="ans">
-                           <p> Node Js </p> <progress value="60" max="100"></progress>
-                           <p> Express js </p> <progress value="70" max="100"></progress>
+                           <p> Node Js </p> <progress value="30" max="100"></progress>
+                           <p> Express js </p> <progress value="40" max="100"></progress>
+                           <p> SpringBoot </p> <progress value="60" max="100"></progress>
                         </div>}
                     </div>
                     <div className="db">
                         <h2 className="heading" onClick={()=> setState3(!show3)}> Database&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i className={show3===true?`fa fa-chevron-up`:`fa fa-chevron-down`} aria-hidden="true"></i></h2>
                         {show3 && <div className="ans">
                            <p> MySQL </p> <progress value="80" max="100"></progress>
+                           <p> Postgress </p> <progress value="60" max="100"></progress>
                            <p> MongoDb </p> <progress value="70" max="100"></progress>
                         </div>}
                     </div>
